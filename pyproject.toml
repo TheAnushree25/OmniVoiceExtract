@@ -1,0 +1,55 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "omnivoice"
+version = "0.2.1"
+description = "Inference-only extract of OmniVoice for zero-shot TTS and voice cloning"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+authors = [{name = "Han Zhu"}]
+keywords = [
+    "tts",
+    "text-to-speech",
+    "speech-synthesis",
+    "zero-shot",
+    "multilingual",
+    "voice-cloning",
+]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "torch>=2.4",
+    "torchaudio>=2.4",
+    "transformers>=5.3.0",
+    "accelerate",
+    "pydub",
+    "numpy",
+    "soundfile",
+    "librosa",
+]
+
+[project.optional-dependencies]
+tn = [
+    "WeTextProcessing",
+    "num2words",
+]
+
+[project.urls]
+Homepage = "https://github.com/TheAnushree25/OmniVoiceExtract"
+Repository = "https://github.com/TheAnushree25/OmniVoiceExtract"
+Upstream = "https://github.com/k2-fsa/OmniVoice"
+
+[tool.hatch.build.targets.sdist]
+include = ["omnivoice"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["omnivoice"]
