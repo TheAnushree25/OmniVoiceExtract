@@ -1,0 +1,9 @@
+# Core dependencies for OmniVoiceExtract
+torch>=2.4.0
+torchaudio>=2.4.0
+transformers>=5.3.0
+accelerate
+pydub
+numpy
+soundfile
+librosa
